@@ -5,3 +5,11 @@
 .img-overlay{
     background-color: black;
 }
+
+.container {
+    width: 350px;
+}
+
+.card {
+    width: 20rem;
+}
