@@ -9,3 +9,25 @@
 .container {
     width: 350px;
 }
+
+#footer-list {
+    padding-inline-start: 0px;
+    list-style: none;
+    display: flex;
+    justify-self: center;
+}
+
+#footer-list li{
+    margin: 4px;
+}
+
+#footer hr {
+    display: flex;
+    width: 30%;
+    justify-self: center;
+}
+
+#footer h6{
+    display: flex;
+    justify-self: center;
+}
